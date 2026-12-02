@@ -1,14 +1,15 @@
 {
-  "name": "my-app",
+  "name": "jq-workbench",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "acdev dev",
     "build": "acdev build",
-    "check": "acdev check"
+    "check": "acdev check",
+    "test:e2e": "acdev test"
   },
   "devDependencies": {
-    "@acde/api": "https://pkgs.dopame.ai/acdev/0.1.3/acde-api-0.1.3.tar.gz"
+    "@acde/api": "https://dl.0x00.community/agentcomputer/acdev/1.2.3/acde-api-1.2.3.tar.gz"
   },
   "packageManager": "bun@1.4.5"
 }
